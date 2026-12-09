@@ -22,7 +22,7 @@ const socialLinks = [
     label: "GitHub",
   },
   {
-    href: "mailto:ryantangmj@u.nus.edu",
+    href: "mailto:ryantang@andrew.cmu.edu",
     icon: <EmailIcon sx={{ fontSize: 20 }} />,
     label: "Email",
   },
@@ -156,7 +156,8 @@ function AboutMe() {
               maxWidth: 480,
             }}
           >
-            An Information Systems graduate from NUS with a passion for building
+            A Master's student in AI Systems Management at Carnegie Mellon University and
+            an Information Systems graduate from NUS, with a passion for building
             intelligent software solutions that bridge AI and real-world impact.
           </Typography>
 

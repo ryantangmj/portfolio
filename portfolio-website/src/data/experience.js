@@ -2,12 +2,12 @@ const experiences = [
   {
     period: "May 2025 – Aug 2025",
     role: "Data Scientist",
-    company: "DBS Bank Ltd",
+    company: "DBS Bank",
     location: "Singapore",
     logo: "https://res.cloudinary.com/dorg7gesr/image/upload/v1767961223/singapore-dbs-bank-logo-dbs-group-holdings-ltd-bank_t8yqfj.jpg",
     bullets: [
-      "Pioneered the bank's first vertical Agentic AI use case using LangGraph and RAG; recognised by the CEO for establishing the enterprise framework for AI agents while reducing Relationship Manager research time by 40%.",
-      "Architected an enterprise brand monitoring pipeline that saved the company $1M+ in annual manpower costs by automating manual classification of 10,000+ monthly social media posts and news articles with a 90%+ F1 score for sentiment and topic accuracy.",
+      "Built DBS's first vertical agentic AI use case: a multi-agent chatbot using LangGraph and RAG that synthesizes house views and generates tailored product recommendations for Relationship Managers, cutting research time by 40%; CEO-recognised.",
+      "Developed and deployed Brand Health Co-pilot, a GenAI tool that benchmarks DBS against competitors by classifying 10,000+ monthly social media and news posts at 90%+ F1 (sentiment, topic) and synthesizing brand insights; validated via LLM-as-a-judge, saving an estimated $1M+ in annual manpower costs.",
     ],
   },
   {
@@ -17,10 +17,10 @@ const experiences = [
     location: "Indonesia",
     logo: "https://res.cloudinary.com/dorg7gesr/image/upload/v1715161931/elevarm_logo_db7s3k.jpg",
     bullets: [
-      "Engineered a credit scoring framework using Random Forest that attained an 82% F1 score, enabling a transition to data-driven risk assessment.",
+      "Replaced intuition-based loan approvals with the company's first data-driven credit scoring model (Random Forest, 82% F1) to predict farmer loan repayment.",
       "Developed a price prediction engine using LSTM, achieving ~10% MAPE for weekly commodity forecasting, a key feature of the credit risk model.",
       "Overcame data scarcity by building automated web scraping pipelines to retrieve historical commodity prices for a proprietary training dataset.",
-      "Deployed a full-stack interface using Flask and AppSheet to operationalise machine learning models for non-technical staff.",
+      "Deployed the models as a Flask API on a cloud-hosted VM, called by an AppSheet interface used by non-technical staff.",
     ],
   },
   {

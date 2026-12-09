@@ -10,8 +10,8 @@ const contacts = [
   {
     icon: <ContactMailIcon sx={{ fontSize: 26 }} />,
     label: "Email",
-    value: "ryantangmj@u.nus.edu",
-    href: "mailto:ryantangmj@u.nus.edu",
+    value: "ryantang@andrew.cmu.edu",
+    href: "mailto:ryantang@andrew.cmu.edu",
   },
   {
     icon: <LinkedInIcon sx={{ fontSize: 26 }} />,

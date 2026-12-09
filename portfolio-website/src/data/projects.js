@@ -32,7 +32,7 @@ const projectDetails = [
       "Cloudinary",
       "shadcn/ui",
     ],
-    githubLink: "https://github.com/ryantangmj/Knotly",
+    githubLink: "https://github.com/ryantangmj/knotly-core",
     imgSrc: [
       "https://res.cloudinary.com/dorg7gesr/image/upload/v1767962628/Screenshot_2026-01-09_at_8.43.40_PM_hx4ymw.png",
       "https://res.cloudinary.com/dorg7gesr/image/upload/v1767962561/Screenshot_2026-01-09_at_8.42.33_PM_bqbhfc.png",
